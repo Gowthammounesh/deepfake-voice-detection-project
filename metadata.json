@@ -1,0 +1,8 @@
+{
+  "name": "Voice Guard AI",
+  "description": "Advanced deepfake voice detection dashboard powered by Gemini 1.5 Flash. Protect against synthetic audio fraud with real-time forensic analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
